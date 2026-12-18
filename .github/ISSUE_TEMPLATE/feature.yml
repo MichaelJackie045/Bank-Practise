@@ -1,0 +1,35 @@
+name: Feature or improvement
+description: Propose a focused product or engineering task.
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or user need
+      description: Who needs this and what are they trying to accomplish?
+      placeholder: As a demo account holder, I need...
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: List observable outcomes that define done.
+      placeholder: |
+        - [ ] Given ... when ... then ...
+        - [ ] Invalid input ...
+    validations:
+      required: true
+  - type: textarea
+    id: tests
+    attributes:
+      label: Test plan
+      description: What automated or manual checks will verify the change?
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risks and open questions
+      description: Mention data, security, accessibility, or migration concerns.
